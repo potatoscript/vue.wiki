@@ -1,4 +1,4 @@
 # Vue.js Cheat Sheets:
 | Title    | Remark/code  |
 | -------------| -----|
-| [Array](https://github.com/potatoscript/javascript/wiki/Basic) | Basic |
+| [Basic](https://github.com/potatoscript/vue/wiki/Basic) | Basic Structure |
