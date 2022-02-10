@@ -28,7 +28,7 @@
 </body>
 </html>
 ```
-
+[home](#Home)
 ### app
 ```javascript
 const app = Vue.createApp({
@@ -73,6 +73,8 @@ button{
    padding: 1rem 1.5rem;
 }
 ```
+
+[home](#Home)
 ### v-on-click
 ```html
 <button v-on:click="getAction()">Click me</button>
