@@ -2,5 +2,5 @@
 | Title    | Remark/code  |
 | -------------| -----|
 | [Basic](https://github.com/potatoscript/vue/wiki/Basic) | Basic Structure |
-| Build your Vue.JS App | Open the terminal and execute 'npm run build' and copy folder 'dist' to your server |
+| Build your Vue.JS App | Open the terminal and execute `npm run build` and copy folder `dist` to your server |
 | [Fetch API data and resolve CORS](https://github.com/potatoscript/vue/wiki/API-Resolve-CORS) | |
