@@ -5,4 +5,4 @@
 | Build your Vue.JS App | Open the terminal and execute `npm run build` and copy folder `dist` to your server |
 | [Fetch API data and resolve CORS](https://github.com/potatoscript/vue/wiki/API-Resolve-CORS) | |
 | [v-conditioning](https://github.com/potatoscript/vue/wiki/Conditioning) | `v-if` and `v-show`|
-| [v-on:EventHandling](https://github.com/potatoscript/vue/wiki/EventHandling) | `v-on:` or `@`|
+| [v-on:EventHandling](https://github.com/potatoscript/vue/wiki/EventHandling) | `v-on:` or `@`　click, dblclick, mouseover, mouseleave|
