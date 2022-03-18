@@ -4,6 +4,7 @@
 | attribute binding| `<a v-bind:href="url">link</a>` or `: = v-bind:`|
 | [Basic](https://github.com/potatoscript/vue/wiki/Basic) | Basic Structure |
 | Build your Vue.JS App | Open the terminal and execute `npm run build` and copy folder `dist` to your server |
+| [Computed Properties](https://github.com/potatoscript/vue/wiki/Computed-Properties) | filter |
 | [Dynamic Class](https://github.com/potatoscript/vue/wiki/Dynamic-Class) | conditioning give a class |
 | [Fetch API data and resolve CORS](https://github.com/potatoscript/vue/wiki/API-Resolve-CORS) | |
 | [v-conditioning](https://github.com/potatoscript/vue/wiki/Conditioning) | `v-if` and `v-show`|
