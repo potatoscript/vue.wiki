@@ -9,6 +9,7 @@
 | [Emitting Custom Events](https://github.com/potatoscript/vue/wiki/Emitting-Custom-Events) | `this.$emit('close')` and Event Modifier  |
 | [Fetch API data and resolve CORS](https://github.com/potatoscript/vue/wiki/API-Resolve-CORS) | |
 | [Global file](https://github.com/potatoscript/vue/wiki/Global-file) | in `assets` folder  |
+| [LifeCycle Hooks](https://github.com/potatoscript/vue/wiki/Lifecycle-Hooks) | `beforeCreate` `created` `beforeMount` `mounted` `beforeUpdate` `updated` `beforeUnmount` `unmounted`  |
 | [Popup Modal](https://github.com/potatoscript/vue/wiki/Popup-Modal) |  |
 | [Props](https://github.com/potatoscript/vue/wiki/Props) | passing value from parent component into child component |
 | [Slots](https://github.com/potatoscript/vue/wiki/slots) | reuse the Modal content structure by passing the template content into component|
