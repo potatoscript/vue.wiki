@@ -9,6 +9,7 @@
 | [Fetch API data and resolve CORS](https://github.com/potatoscript/vue/wiki/API-Resolve-CORS) | |
 | [Global file](https://github.com/potatoscript/vue/wiki/Global-file) | in `assets` folder  |
 | [Popup Modal](https://github.com/potatoscript/vue/wiki/Popup-Modal) |  |
+| [Props](https://github.com/potatoscript/vue/wiki/Props) | passing value from parent component into child component |
 | [Template Refs](https://github.com/potatoscript/vue/wiki/Refs) | `this.$refs.name` = `document.getElementById("name")` |
 | [v-conditioning](https://github.com/potatoscript/vue/wiki/Conditioning) | `v-if` and `v-show`|
 | [v-for](https://github.com/potatoscript/vue/wiki/v-for) | Outputting Lists |
