@@ -3,7 +3,7 @@
 * [index.html](#index) 
 * [app.js](#app)
 * [style.css](#style)
-* [v-on:click](#v-on-click)
+* [vue cli(comand line interface)](#vue-cli)
 
 ### index
 ```html
@@ -75,33 +75,43 @@ button{
 ```
 
 [home](#Home)
-### v-on-click
-```html
-<button v-on:click="getAction()">Click me</button>
-```
-```javascript
-const app = Vue.createApp({
-   data(){
-      return{
-         country: 'Malaysia',
-         language: 'Malay',
-         type: 'country',
-      }
+### vue-cli
+- Install Vue CLI
+1. Install node.js at 'https://nodejs.org/en/'
+2. After the installation completed open your `Command Prompt` and type `node -v` to check the node is installed correctly
+3. Install the Vue CLI by typing `npm install -g @vue/cli`
+4. Create Project : type `vue create project-name`
+5. deselect the `Linter/Formatter` next select `In dedicated config files` 
+6. open the project in vs code via cd to the project folder and type `code .`
+7. the model components
+```vue
+<template> 
+   <HelloWorld msg="Welcome to Vue.js" />  //use or apply the component
+</template>
+<script>
+import HelloWorld from './components/HelloWorld.vue' //import the component
+export default{
+   name: 'App',
+   components: {
+      HelloWorld  //register the component
    }
-   methods:{
-      getAction(){
-         //you can access to the object in the data() with the keyword this
-         this.country = "Japan"
-         this.language = "Japanese"
-         this.type = "country"
-      }
+}
+</script>
+``` 
+- HelloWorld.vue
+```vue
+<template>
+  <H3>Hello World</H3>
+</template>
+<script>
+   export default{
+      name: 'HelloWorld'
+      
    }
-})
+</script>
 ```
 
-
-
-
+- note you need to run `npm install` at the terminal every time after you download the core project from github for you to able to run and build the project
 
 
 
