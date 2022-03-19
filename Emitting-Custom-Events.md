@@ -6,7 +6,7 @@ emitting let you fire or trigger the parent function from the child function
    <div v-if="showModel">
       <Modal :header="header" :text="text" theme="sale"  @close="toggleModal" /> //we assign the this.$emit('close') 
    </div>
-   <button @click="toggleModal">open modal</button>
+   <button @click.alt="toggleModal">open modal</button> //event modifier click + alt key
 </template>
 <script>
 import Modal from './components/Modal.vue'
@@ -32,7 +32,7 @@ export default{
 - Modal.vue
 ```vue
 <template>
-   <div class="backdrop" @click="closeModal">
+   <div class="backdrop" @click.self="closeModal">  //event modifier click only happen on the self component
       <div class="modal" :class="{ sale: theme=== 'sale'}">
          <h1>{{ header }}</h1>
       </div>
