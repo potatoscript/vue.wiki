@@ -6,6 +6,7 @@
 | Build your Vue.JS App | Open the terminal and execute `npm run build` and copy folder `dist` to your server |
 | [Computed Properties](https://github.com/potatoscript/vue/wiki/Computed-Properties) | filter |
 | [Dynamic Class](https://github.com/potatoscript/vue/wiki/Dynamic-Class) | conditioning give a class |
+| [Emitting Custom Events](https://github.com/potatoscript/vue/wiki/Emitting-Custom-Events) |  |
 | [Fetch API data and resolve CORS](https://github.com/potatoscript/vue/wiki/API-Resolve-CORS) | |
 | [Global file](https://github.com/potatoscript/vue/wiki/Global-file) | in `assets` folder  |
 | [Popup Modal](https://github.com/potatoscript/vue/wiki/Popup-Modal) |  |
