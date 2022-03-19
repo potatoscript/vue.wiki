@@ -14,6 +14,7 @@
       methods: {
          handleClick(){
             console.log(this.$refs.name)
+            this.$refs.name.classList.add('newClass')
          }
       }
    }
