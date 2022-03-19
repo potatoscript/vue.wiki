@@ -7,7 +7,7 @@
 | [Computed Properties](https://github.com/potatoscript/vue/wiki/Computed-Properties) | filter |
 | [Dynamic Class](https://github.com/potatoscript/vue/wiki/Dynamic-Class) | conditioning give a class |
 | [Fetch API data and resolve CORS](https://github.com/potatoscript/vue/wiki/API-Resolve-CORS) | |
-| [Template Refs](https://github.com/potatoscript/vue/wiki/Refs) | |
+| [Template Refs](https://github.com/potatoscript/vue/wiki/Refs) | `document.getElementById(id)` |
 | [v-conditioning](https://github.com/potatoscript/vue/wiki/Conditioning) | `v-if` and `v-show`|
 | [v-for](https://github.com/potatoscript/vue/wiki/v-for) | Outputting Lists |
 | [v-on:EventHandling](https://github.com/potatoscript/vue/wiki/EventHandling) | `v-on:` or `@`　click, dblclick, mouseover, mouseleave, mousemove|
