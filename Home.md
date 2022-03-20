@@ -12,6 +12,7 @@
 | [LifeCycle Hooks](https://github.com/potatoscript/vue/wiki/Lifecycle-Hooks) | `beforeCreate` `created` `beforeMount` `mounted` `beforeUpdate` `updated` `beforeUnmount` `unmounted`  |
 | [Popup Modal](https://github.com/potatoscript/vue/wiki/Popup-Modal) |  |
 | [Props](https://github.com/potatoscript/vue/wiki/Props) | passing value from parent component into child component |
+| [Router](https://github.com/potatoscript/vue/wiki/Router) | `Navbar Component` `Article Component` `Sidebar Component`  |
 | [Slots](https://github.com/potatoscript/vue/wiki/slots) | reuse the Modal content structure by passing the template content into component|
 | [Teleport](https://github.com/potatoscript/vue/wiki/teleport) | vue3 feature, put your component content to other place|
 | [Template Refs](https://github.com/potatoscript/vue/wiki/Refs) | `this.$refs.name` = `document.getElementById("name")` |
