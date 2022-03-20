@@ -17,4 +17,5 @@
 | [Template Refs](https://github.com/potatoscript/vue/wiki/Refs) | `this.$refs.name` = `document.getElementById("name")` |
 | [v-conditioning](https://github.com/potatoscript/vue/wiki/Conditioning) | `v-if` and `v-show`|
 | [v-for](https://github.com/potatoscript/vue/wiki/v-for) | Outputting Lists |
+| [v-model](https://github.com/potatoscript/vue/wiki/v-model) | Forms & Input Fields |
 | [v-on:EventHandling](https://github.com/potatoscript/vue/wiki/EventHandling) | `v-on:` or `@`　click, dblclick, mouseover, mouseleave, mousemove|
