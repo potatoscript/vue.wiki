@@ -13,6 +13,7 @@
 | [Popup Modal](https://github.com/potatoscript/vue/wiki/Popup-Modal) |  |
 | [Props](https://github.com/potatoscript/vue/wiki/Props) | passing value from parent component into child component |
 | [Router](https://github.com/potatoscript/vue/wiki/Router) | `Navbar Component` `Article Component` `Sidebar Component`  |
+| [Router 2](https://github.com/potatoscript/vue/wiki/Router-2) | use default (Vue 3 Preview) |
 | [Router - Redirects](https://github.com/potatoscript/vue/wiki/Router-Redirects) | Redirects & 404's  |
 | [Slots](https://github.com/potatoscript/vue/wiki/slots) | reuse the Modal content structure by passing the template content into component|
 | [Teleport](https://github.com/potatoscript/vue/wiki/teleport) | vue3 feature, put your component content to other place|
