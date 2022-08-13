@@ -1,4 +1,16 @@
 # Vue.js Cheat Sheets:
+[getting Delete 'cr' [prettier/prettier]?](https://stackoverflow.com/questions/53516594/why-do-i-keep-getting-delete-cr-prettier-prettier)
+- solution : Setting the "endOfLine":"auto" in your .prettierrc (or .prettierrc.json) file (inside the object)
+- Or set the following inside the rules object of the eslintrc file.
+```vue
+'prettier/prettier': [
+  'error',
+  {
+    'endOfLine': 'auto',
+  }
+]
+```
+
 | Title    | Remark/code  |
 | -------------| -----|
 | attribute binding| `<a v-bind:href="url">link</a>` or `: = v-bind:`|
