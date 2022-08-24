@@ -52,5 +52,19 @@ to
 fetch('http://localhost:8082/api/car/get-all-cars')
 ```
 
+- Another way is to enable CORS in ASP.NET Core API Application
+ - Startup.cs add the below code in Configure method
+```c#
+app.UseCors(options => options.AllowAnyOrigin());
+```
+  - ConfigureServices method add
+```c#
+services.AddCors(c =>
+{
+  c.AddPolicy("AllowOrigin", options => options.AllowAnyOrigin());
+});
+```
+    The above code tells that the API's can be accessed from any origin globally
+
 
 
