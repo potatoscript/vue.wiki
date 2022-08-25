@@ -10,6 +10,8 @@
   }
 ]
 ```
+- Getting 404 error on axios
+  - set the `<input type="number">` if it is integer
 
 | Title    | Remark/code  |
 | -------------| -----|
