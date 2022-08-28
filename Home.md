@@ -38,3 +38,4 @@
 | [v-on:EventHandling](https://github.com/potatoscript/vue/wiki/EventHandling) | `v-on:` or `@`　click, dblclick, mouseover, mouseleave, mousemove|
 | [Boostrap](https://github.com/potatoscript/vue/wiki/bootstrap) | [Adding bootstrap to Vue CLI project - Stack Overflow](https://stackoverflow.com/questions/42684661/adding-bootstrap-to-vue-cli-project) |
 | [Import Module](https://github.com/potatoscript/vue/wiki/Import-Module) | need to export it first `export default moduleName;` |
+| [Deploying Vue.js app to Github Pages](https://github.com/potatoscript/vue/wiki/deploy-to-github) | use bash to `chmod +x deploy.sh` |
