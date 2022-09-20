@@ -41,3 +41,4 @@
 | [Import Module](https://github.com/potatoscript/vue/wiki/Import-Module) | need to export it first `export default moduleName;` |
 | [Deploying Vue.js app to Github Pages](https://github.com/potatoscript/vue/wiki/deploy-to-github) | use bash to `chmod +x deploy.sh` |
 | [Chart.js in Vue.js app](https://github.com/potatoscript/vue/wiki/chartjs) | use chart.js in vue js application |
+| [Dictionary List](https://github.com/potatoscript/vue/wiki/dictionary) | get dictionary data |
