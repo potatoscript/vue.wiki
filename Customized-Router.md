@@ -1,4 +1,5 @@
 - MyRouter.vue
+  - the target component was set by the prop from the app.vue
 ```vue
 <!-- Router.vue -->
 <template>
@@ -32,6 +33,7 @@ export default {
 </script>
 ```
 - Application.vue
+  - pass the tab target into prop called `page` and set into `<app-router :page="page"></app-router>`
 ```vue
 <template>
   <div>
