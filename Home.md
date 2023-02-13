@@ -44,6 +44,6 @@
   - Getting 404 error on axios
     - set the `<input type="number">` if it is integer
 
-- To disable vue/multi-word-component-names eslint rue in `.eslintrc.js`
+- To disable vue/multi-word-component-names eslint rue in `.eslintrc.js`<br>
   `rules:{ 'vue/multi-word-component-names' : 0 }`
 
