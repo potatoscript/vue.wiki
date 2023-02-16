@@ -29,6 +29,7 @@
 | [Deploying Vue.js app to Github Pages](https://github.com/potatoscript/vue/wiki/deploy-to-github) | use bash to `chmod +x deploy.sh` |
 | [Chart.js in Vue.js app](https://github.com/potatoscript/vue/wiki/chartjs) | use chart.js in vue js application |
 | [Dictionary List](https://github.com/potatoscript/vue/wiki/dictionary) | get dictionary data |
+| [watch](https://github.com/potatoscript/vue/wiki/watch) | Event on route change |
 
 - [getting Delete 'cr' [prettier/prettier]?](https://stackoverflow.com/questions/53516594/why-do-i-keep-getting-delete-cr-prettier-prettier)
   - solution : Setting the "endOfLine":"auto" in your .prettierrc (or .prettierrc.json) file (inside the object)
